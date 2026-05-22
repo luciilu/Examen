@@ -11,7 +11,7 @@ public class ConnexionDB {
 
     String url = "jdbc:postgresql://aws-1-eu-north-1.pooler.supabase.com:6543/postgres?pgbouncer=true";
     String user = "postgres.vdjexqvtsxpowyyicclj";
-    String password = "luciaContraseña1234";
+    String password = "";
 
     public Connection conectarBaseDatos() throws SQLException {
 
