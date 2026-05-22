@@ -1,0 +1,6 @@
+id,nombre,departamento,tipo,salarioBase,mesesContrato,complemento
+1,Ana García,Informática,FIJO,1600,0,300
+2,Luis Pérez,Ventas,TEMPORAL,1200,6,0
+3,Marta López,Administración,FIJO,1500,0,250
+4,Carlos Ruiz,Marketing,TEMPORAL,1100,3,0
+5,Sofía Martínez,Informática,FIJO,1800,0,400
